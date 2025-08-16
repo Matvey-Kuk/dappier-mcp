@@ -14,6 +14,8 @@ Enable fast, free real-time web search and access premium data from trusted medi
 
 <br>
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/DappierAI/dappier-mcp)](https://archestra.ai/mcp-catalog/dappierai__dappier-mcp)
+
 <a href="https://smithery.ai/server/@DappierAI/dappier-mcp" target="_blank"><img alt="Smithery Badge" src="https://smithery.ai/badge/@DappierAI/dappier-mcp"></a>
 
 <br>
